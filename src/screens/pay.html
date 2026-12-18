@@ -1,0 +1,41 @@
+
+<!-- ===== 12 · Payment · design width 390px ===== -->
+<div class="app-screen" style="width: 100%; max-width: 390px; margin: 0 auto; box-sizing: border-box; position: relative; overflow: clip; background: #071426; color: #F4F0E5; font-family: 'DM Sans', sans-serif; display: flex; flex-direction: column">
+<svg aria-hidden="true" width="390" height="420" viewBox="0 0 390 420" fill="none" style="position: absolute; top: 0; left: 0; pointer-events: none">
+<defs>
+<radialGradient id="veilGlow-pay" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(195 150) scale(300)">
+<stop stop-color="#D7B84A" stop-opacity="0.18"/>
+<stop offset="1" stop-color="#D7B84A" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="390" height="420" fill="url(#veilGlow-pay)"/>
+<path d="M-60 250 C 60 68, 330 68, 450 250 L450 288 C 330 110, 60 110, -60 288 Z" fill="#D7B84A" fill-opacity="0.05"/>
+<path d="M-60 250 C 60 68, 330 68, 450 250" stroke="#E7D58B" stroke-opacity="0.5" stroke-width="1"/>
+<path d="M-60 288 C 60 110, 330 110, 450 288" stroke="#D7B84A" stroke-opacity="0.28" stroke-width="1"/>
+<circle cx="195" cy="113" r="2.5" fill="#E7D58B"/>
+<circle cx="84" cy="96" r="1" fill="#E7D58B" fill-opacity="0.6"/>
+<circle cx="300" cy="104" r="1" fill="#E7D58B" fill-opacity="0.5"/>
+</svg>
+<div class="palm-intro" style="position: relative; padding: 56px 24px 0; display: flex; flex-direction: column">
+<div style="display: flex; flex-direction: column; align-items: flex-start">
+<div style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #D7B84A">Payment</div>
+<a href="/aura-pro" aria-label="Back to packages" style="width: 44px; height: 44px; margin-left: -12px; display: flex; align-items: center; justify-content: center; color: #AEB7C5; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></a>
+</div>
+<div style="margin-top: 12px; display: flex; flex-direction: column; gap: 12px">
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 38px; line-height: 1.08">Review your package.</h1>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #AEB7C5">Review your subscription before continuing to secure checkout.</p>
+</div>
+</div>
+<div class="palm-scroll" style="position: relative; padding: 28px 24px; display: flex; flex-direction: column; gap: 12px">
+<section class="pay-package" aria-labelledby="pay-package-heading">
+<h2 id="pay-package-heading" class="pay-label">Aura Pro</h2>
+<p class="pay-price"><strong>$19.99</strong> <span>per month · USD</span></p>
+<p data-pay-terms class="pay-terms">Check your trial availability at sign-in.</p>
+</section>
+<p class="pay-note">Cancel future renewals from your profile.</p>
+</div>
+<div class="palm-cta" style="position: relative; padding: 0 24px 26px">
+<p data-pay-status role="status" class="pay-status"></p>
+<button type="button" data-pay-action disabled>Subscribe</button>
+</div>
+</div>

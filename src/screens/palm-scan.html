@@ -1,0 +1,299 @@
+<!-- ===== 02 · Palm Scan · design width 390px ===== -->
+<div
+  class="app-screen palm-scan-screen"
+  style="
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    position: relative;
+    overflow: clip;
+    background: #071426;
+    color: #f4f0e5;
+    font-family: &quot;DM Sans&quot;, sans-serif;
+    display: flex;
+    flex-direction: column;
+    padding: 56px 28px 36px;
+  "
+>
+  <svg
+    aria-hidden="true"
+    width="390"
+    height="300"
+    viewBox="0 0 390 300"
+    fill="none"
+    style="position: absolute; top: 0; left: 0; pointer-events: none"
+  >
+    <defs>
+      <radialGradient
+        id="veilGlow-palm-scan"
+        cx="0"
+        cy="0"
+        r="1"
+        gradientUnits="userSpaceOnUse"
+        gradientTransform="translate(330 10) scale(280)"
+      >
+        <stop stop-color="#D7B84A" stop-opacity="0.16" />
+        <stop offset="1" stop-color="#D7B84A" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <rect width="390" height="300" fill="url(#veilGlow-palm-scan)" />
+    <path
+      d="M120 -20 C 190 70, 300 120, 430 110"
+      stroke="#E7D58B"
+      stroke-opacity="0.35"
+      stroke-width="1"
+    />
+    <path
+      d="M70 -20 C 160 110, 300 170, 430 160"
+      stroke="#D7B84A"
+      stroke-opacity="0.18"
+      stroke-width="1"
+    />
+  </svg>
+  <div
+    class="palm-intro"
+    style="position: relative; display: flex; flex-direction: column; gap: 10px"
+  >
+    <div style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #d7b84a">
+      Step 1 · Palmistry
+    </div>
+    <h1
+      style="
+        margin: 0;
+        font-family: &quot;Cormorant Garamond&quot;, serif;
+        font-weight: 500;
+        font-size: 38px;
+        line-height: 1.08;
+      "
+    >
+      Scan your palm
+    </h1>
+    <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #aeb7c5">
+      A single photo lets AURALIGN read your visible lines and mounts and create a reflective
+      timeline from age 10 onwards.
+    </p>
+  </div>
+  <div class="palm-scroll">
+    <div
+      class="palm-frame"
+      role="button"
+      tabindex="0"
+      aria-label="Open your camera to scan your palm"
+      style="
+        position: relative;
+        border: 1px solid rgba(231, 213, 139, 0.18);
+        border-radius: 12px;
+        background: #0a1b32;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      "
+    >
+      <input
+        aria-hidden="true"
+        tabindex="-1"
+        data-palm-camera
+        type="file"
+        accept="image/*"
+        capture="environment"
+        style="display: none"
+      />
+      <div
+        style="
+          position: absolute;
+          top: 12px;
+          left: 12px;
+          width: 22px;
+          height: 22px;
+          border-top: 1.5px solid #d7b84a;
+          border-left: 1.5px solid #d7b84a;
+        "
+      ></div>
+      <div
+        style="
+          position: absolute;
+          top: 12px;
+          right: 12px;
+          width: 22px;
+          height: 22px;
+          border-top: 1.5px solid #d7b84a;
+          border-right: 1.5px solid #d7b84a;
+        "
+      ></div>
+      <div
+        style="
+          position: absolute;
+          bottom: 12px;
+          left: 12px;
+          width: 22px;
+          height: 22px;
+          border-bottom: 1.5px solid #d7b84a;
+          border-left: 1.5px solid #d7b84a;
+        "
+      ></div>
+      <div
+        style="
+          position: absolute;
+          bottom: 12px;
+          right: 12px;
+          width: 22px;
+          height: 22px;
+          border-bottom: 1.5px solid #d7b84a;
+          border-right: 1.5px solid #d7b84a;
+        "
+      ></div>
+      <svg
+        aria-label="Palm outline with heart, head, life and fate lines"
+        role="img"
+        width="140"
+        height="180"
+        viewBox="0 0 210 270"
+        fill="none"
+      >
+        <rect
+          x="48"
+          y="34"
+          width="24"
+          height="110"
+          rx="12"
+          fill="#0A1B32"
+          stroke="#AEB7C5"
+          stroke-opacity="0.55"
+          stroke-width="1.2"
+        />
+        <rect
+          x="76"
+          y="14"
+          width="24"
+          height="130"
+          rx="12"
+          fill="#0A1B32"
+          stroke="#AEB7C5"
+          stroke-opacity="0.55"
+          stroke-width="1.2"
+        />
+        <rect
+          x="104"
+          y="6"
+          width="24"
+          height="138"
+          rx="12"
+          fill="#0A1B32"
+          stroke="#AEB7C5"
+          stroke-opacity="0.55"
+          stroke-width="1.2"
+        />
+        <rect
+          x="132"
+          y="26"
+          width="24"
+          height="118"
+          rx="12"
+          fill="#0A1B32"
+          stroke="#AEB7C5"
+          stroke-opacity="0.55"
+          stroke-width="1.2"
+        />
+        <rect
+          x="160"
+          y="112"
+          width="24"
+          height="92"
+          rx="12"
+          transform="rotate(32 172 158)"
+          fill="#0A1B32"
+          stroke="#AEB7C5"
+          stroke-opacity="0.55"
+          stroke-width="1.2"
+        />
+        <rect
+          x="44"
+          y="112"
+          width="118"
+          height="146"
+          rx="42"
+          fill="#0A1B32"
+          stroke="#AEB7C5"
+          stroke-opacity="0.55"
+          stroke-width="1.2"
+        />
+        <path
+          d="M56 152 Q 100 132 148 142"
+          stroke="#E7D58B"
+          stroke-width="1.6"
+          stroke-linecap="round"
+        />
+        <path
+          d="M150 164 Q 104 162 60 184"
+          stroke="#D7B84A"
+          stroke-width="1.6"
+          stroke-linecap="round"
+        />
+        <path
+          d="M146 160 Q 110 190 118 250"
+          stroke="#D7B84A"
+          stroke-width="1.6"
+          stroke-linecap="round"
+        />
+        <path
+          d="M98 246 L 96 172"
+          stroke="#E7D58B"
+          stroke-opacity="0.7"
+          stroke-width="1.2"
+          stroke-linecap="round"
+          stroke-dasharray="3 4"
+        />
+      </svg>
+    </div>
+    <div class="palm-options">
+      <label
+        ><input type="checkbox" data-palm-consent /> I consent to sending my palm photo to AI
+        for analysis and temporarily storing the reading for 24 hours. The photo itself is not
+        saved.</label
+      >
+      <p data-palm-status role="status" style="color: #e7d58b"></p>
+    </div>
+    <a href="/palm-analysis" data-palm-existing hidden>View existing reading</a>
+  </div>
+  <div class="palm-cta" style="position: relative; display: flex; flex-direction: column; gap: 6px">
+    <button
+      type="button"
+      data-palm-submit
+      style="
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 56px;
+        border-radius: 8px;
+        background: #d7b84a;
+        color: #071426;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        text-decoration: none;
+      "
+    >
+      Scan my palm
+    </button>
+    <a
+      href="/sign-in"
+      style="
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 48px;
+        color: #f4f0e5;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-color: rgba(215, 184, 74, 0.7);
+      "
+      >Skip this step</a
+    >
+  </div>
+</div>

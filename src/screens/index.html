@@ -1,0 +1,59 @@
+
+<div class="index">
+<div class="eyebrow">AURALIGN · Version 02</div>
+<h1>AURA PRO prototype</h1>
+<p>All ten AURA PRO screens in one file, in the Solar Veil system. Use the menu at the top to jump to a screen, or tap through the app as a user would: every button and tab that leads somewhere is linked. If your viewer does not run scripts (some phone and email previews), all ten screens appear one after another below and the links jump between them.</p>
+<h2>Screens</h2>
+<div class="list">
+<a href="/welcome">01 · Welcome<span>#welcome</span></a>
+<a href="/palm-scan">02 · Palm Scan<span>#palm-scan</span></a>
+<a href="/palm-analysis">03 · Palm Analysis + Life Timeline<span>#palm-analysis</span></a>
+<a href="/sign-in">04 · Sign in<span>#sign-in</span></a>
+<a href="/birth-details">05 · Birth details<span>#birth-details</span></a>
+<a href="/today">06 · Today<span>#today</span></a>
+<a href="/cosmic">07 · Cosmic<span>#cosmic</span></a>
+<a href="/aura">08 · AURA<span>#aura</span></a>
+<a href="/profile">09 · Profile: Information<span>#profile</span></a>
+<a href="/help">10 · Go Deeper, FAQ and Feedback<span>#help</span></a>
+<a href="/aura-pro">11 · Aura Packages<span>#aura-pro</span></a>
+<a href="/pay">12 · Payment<span>#pay</span></a>
+</div>
+<h2>Flow</h2>
+<p>Welcome → Palm Scan → Palm Analysis (only if the user scans; Skip goes straight to Sign in) → Sign in (Apple, Google, Facebook or email) → Birth details (date, time and place of birth) → Today. The bottom navigation links Today, Cosmic, AURA and Profile. Profile shows your information and links to one screen that holds Go Deeper, FAQ and Feedback, with a back arrow to Profile.</p>
+<h2>Colour tokens</h2>
+<div class="scroll"><table>
+<thead><tr><th>Role</th><th>Value</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td>Primary background</td><td><span class="sw" style="background:#071426"></span><code>#071426</code></td><td>Screens, navigation, large surfaces</td></tr>
+<tr><td>Card surface</td><td><span class="sw" style="background:#0A1B32"></span><code>#0A1B32</code></td><td>Cards and inputs</td></tr>
+<tr><td>Message surface</td><td><span class="sw" style="background:#12294A"></span><code>#12294A</code></td><td>The user's chat bubble in AURA</td></tr>
+<tr><td>Primary accent</td><td><span class="sw" style="background:#D7B84A"></span><code>#D7B84A</code></td><td>CTAs, active nav, chart lines, key numbers</td></tr>
+<tr><td>Secondary highlight</td><td><span class="sw" style="background:#E7D58B"></span><code>#E7D58B</code></td><td>Fine highlights, outline-button text</td></tr>
+<tr><td>Text</td><td><span class="sw" style="background:#F4F0E5"></span><code>#F4F0E5</code></td><td>Primary readable text</td></tr>
+<tr><td>Muted text</td><td><span class="sw" style="background:#AEB7C5"></span><code>#AEB7C5</code></td><td>Labels and metadata</td></tr>
+<tr><td>Card border</td><td><code>rgba(231, 213, 139, 0.16)</code></td><td>1px on cards; <code>rgba(215, 184, 74, 0.5)</code> when emphasised</td></tr>
+<tr><td>Divider</td><td><code>rgba(174, 183, 197, 0.16)</code></td><td>Row separators and the nav top border</td></tr>
+</tbody></table></div>
+<h2>Type and shape</h2>
+<div class="scroll"><table>
+<thead><tr><th>Element</th><th>Spec</th></tr></thead>
+<tbody>
+<tr><td>Headlines</td><td>Cormorant Garamond 500 · 36–38px screen titles, 28–30px section titles, 22–26px card titles</td></tr>
+<tr><td>Body and UI</td><td>DM Sans 400 / 500 / 600 · 14–16px body, 12–13px metadata</td></tr>
+<tr><td>Eyebrow labels</td><td>DM Sans 11px, uppercase, letter-spacing 0.18–0.2em</td></tr>
+<tr><td>Primary button</td><td>56px tall, radius 8px, accent fill, 14px / 600, uppercase, letter-spacing 0.16em</td></tr>
+<tr><td>ASK AURA button</td><td>44px tall, radius 6px, 1px accent outline, 12px / 600, uppercase</td></tr>
+<tr><td>Cards</td><td>Radius 10px, 1px border, 16–18px padding, no shadow</td></tr>
+<tr><td>Bottom navigation</td><td>78px tall, four equal columns, 24px stroke icons at 1.4 weight, 9.5px labels, fixed to the bottom while scrolling</td></tr>
+</tbody></table></div>
+<h2>Build notes</h2>
+<ul>
+<li><b>Structure.</b> Each screen is a <code>&lt;section class="screen"&gt;</code> with an id matching the list above, so <code>#today</code> opens Today directly. A short script shows one screen at a time; without it, every screen is shown in order on one long page.</li>
+<li><b>Layout.</b> Designed at 390px wide and centred with a 390px maximum width. Styles are inline on each element, so each screen can be lifted out on its own.</li>
+<li><b>Fonts.</b> Cormorant Garamond and DM Sans load from Google Fonts. Self-host them for production.</li>
+<li><b>Graphics.</b> The Solar Veil arcs, natal chart, palm outline and icons are inline SVG. The chart is a 300 × 300 North Indian layout with whole-sign houses.</li>
+<li><b>States shown.</b> Today shows the first priority expanded. AURA shows context carried over from Cosmic by ASK AURA. Go Deeper, FAQ and Feedback shows the first FAQ answer open; its three tabs jump to each section.</li>
+<li><b>Sample data.</b> The name, birth details, planet positions and readings are illustrative placeholders. Bracketed text such as [Terms] still needs final copy.</li>
+<li><b>Not wired up.</b> Inputs, chips and rating buttons have no logic behind them. Only navigation between screens works.</li>
+</ul>
+</div>

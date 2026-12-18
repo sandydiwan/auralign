@@ -1,0 +1,2 @@
+[{"capability":"code","source":"single static HTML prototype (10 screens)","outcome":"migrate","status":"verified","next_action":"none"},
+{"capability":"schema/records/auth/storage/providers","source":"none (prototype notes: inputs not wired, only navigation works)","outcome":"absent","status":"verified","next_action":"none"}]

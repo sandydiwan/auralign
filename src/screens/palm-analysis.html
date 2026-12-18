@@ -1,0 +1,64 @@
+<!-- Palm reading report, styled from the Launchpad Haven screen reference. -->
+<div
+  class="app-screen palm-analysis-screen"
+  style="
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    position: relative;
+    overflow: clip;
+    background: #071426;
+    color: #f4f0e5;
+    font-family: &quot;DM Sans&quot;, sans-serif;
+    display: flex;
+    flex-direction: column;
+    padding: 56px 28px 36px;
+  "
+>
+  <svg
+    aria-hidden="true"
+    width="390"
+    height="300"
+    viewBox="0 0 390 300"
+    fill="none"
+    style="position: absolute; top: 0; left: 0; pointer-events: none"
+  >
+    <defs>
+      <radialGradient
+        id="veilGlow-palm-analysis"
+        cx="0"
+        cy="0"
+        r="1"
+        gradientUnits="userSpaceOnUse"
+        gradientTransform="translate(330 10) scale(280)"
+      >
+        <stop stop-color="#D7B84A" stop-opacity="0.16" />
+        <stop offset="1" stop-color="#D7B84A" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <rect width="390" height="300" fill="url(#veilGlow-palm-analysis)" />
+    <path d="M120 -20 C190 70 300 120 430 110" stroke="#E7D58B" stroke-opacity=".35" />
+    <path d="M70 -20 C160 110 300 170 430 160" stroke="#D7B84A" stroke-opacity=".18" />
+  </svg>
+  <header class="palm-intro">
+    <div class="palm-summary-label">Your palm reading</div>
+    <h1 data-palm-summary-title>Reading your palm</h1>
+    <p class="palm-summary-copy" data-palm-summary-copy aria-live="polite">
+      Your reading will appear here after your scan.
+    </p>
+  </header>
+  <div class="palm-scroll" data-palm-results aria-live="polite">
+    <p class="palm-result-note">Loading your reading…</p>
+  </div>
+  <footer class="palm-cta">
+    <a href="/sign-in" class="palm-report-continue">Continue</a>
+    <div class="palm-report-actions" aria-label="Palm reading actions" style="margin-top: 18px; display: flex; align-items: center; justify-content: flex-end; gap: 8px">
+      <button type="button" class="cosmic-retry" data-palm-download disabled>Download PDF</button>
+      <button type="button" data-palm-share aria-label="Share PDF on WhatsApp" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 8px; border: 1px solid rgba(215, 184, 74, 0.6); background: transparent; color: #D7B84A; text-decoration: none" disabled>
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.6 6.8-4.2M8.6 13.4l6.8 4.2"/></svg>
+      </button>
+    </div>
+    <p data-palm-share-status role="status" aria-live="polite"></p>
+  </footer>
+</div>

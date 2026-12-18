@@ -1,0 +1,95 @@
+
+<!-- ===== 07 · Cosmic · design width 390px ===== -->
+<div class="app-screen" style="width: 100%; max-width: 390px; margin: 0 auto; box-sizing: border-box; position: relative; overflow: clip; background: #071426; color: #F4F0E5; font-family: 'DM Sans', sans-serif; display: flex; flex-direction: column">
+<svg aria-hidden="true" width="390" height="300" viewBox="0 0 390 300" fill="none" style="position: absolute; top: 0; left: 0; pointer-events: none">
+<defs>
+<radialGradient id="veilGlow-cosmic" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(330 10) scale(280)">
+<stop stop-color="#D7B84A" stop-opacity="0.14"/>
+<stop offset="1" stop-color="#D7B84A" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="390" height="300" fill="url(#veilGlow-cosmic)"/>
+<path d="M120 -20 C 190 70, 300 120, 430 110" stroke="#E7D58B" stroke-opacity="0.3" stroke-width="1"/>
+</svg>
+<div class="cosmic-body" style="position: relative; padding: 56px 24px 12px; display: flex; flex-direction: column; flex: 1; min-height: 0">
+<div class="palm-intro" style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #D7B84A">Cosmic</div>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 38px; line-height: 1.08">Your natal chart</h1>
+<div data-cosmic-birth style="font-size: 13px; color: #AEB7C5"></div>
+</div>
+<div class="palm-scroll">
+<p data-cosmic-status role="status">We&rsquo;re generating your Cosmic analysis. Please wait a moment.</p>
+<a data-cosmic-edit href="/birth-details" hidden>Edit birth details</a>
+<button class="cosmic-retry" type="button" data-cosmic-retry hidden>Try again</button>
+<button class="cosmic-retry" type="button" data-cosmic-report-retry hidden>Retry report</button>
+<div data-cosmic-content hidden>
+<div style="margin-top: 24px; background: #0A1B32; border: 1px solid rgba(231, 213, 139, 0.16); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; align-items: center; gap: 12px">
+<svg role="img" data-cosmic-chart aria-label="North Indian natal chart" style="max-width: 100%; height: auto" width="308" height="308" viewBox="-4 -4 308 308" fill="none">
+<path d="M150 0L225 75L150 150L75 75Z" fill="#D7B84A" fill-opacity="0.09"/>
+<rect x="0" y="0" width="300" height="300" stroke="#D7B84A" stroke-width="1.4"/>
+<path d="M0 0L300 300M300 0L0 300" stroke="#D7B84A" stroke-opacity="0.75" stroke-width="1"/>
+<path d="M150 0L300 150L150 300L0 150Z" stroke="#D7B84A" stroke-opacity="0.75" stroke-width="1"/>
+<g font-family="'DM Sans', sans-serif" font-size="10" fill="#AEB7C5" text-anchor="middle"></g>
+<g font-family="'DM Sans', sans-serif" font-size="13" font-weight="500" fill="#F4F0E5" text-anchor="middle"></g>
+</svg>
+<div style="font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; color: #AEB7C5">North Indian chart · Whole-sign houses</div>
+</div>
+<div style="margin-top: 12px; background: #0A1B32; border: 1px solid rgba(231, 213, 139, 0.16); border-radius: 10px; padding: 4px 18px; display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding: 12px 0; border-bottom: 1px solid rgba(174, 183, 197, 0.14)">
+<div style="font-size: 13px; color: #AEB7C5">Rising / Lagna</div>
+<div style="display: flex; align-items: baseline; gap: 8px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.1; color: #D7B84A" data-cosmic-rising></span></div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; padding: 12px 0">
+<div style="font-size: 13px; color: #AEB7C5">Moon / Chandra</div>
+<div style="display: flex; align-items: baseline; gap: 8px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.1; color: #D7B84A" data-cosmic-moon></span></div>
+</div>
+</div>
+<div style="margin-top: 22px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #AEB7C5">In plain language</div>
+<div class="cosmic-phrase" data-cosmic-phrase></div>
+<div data-cosmic-summary></div>
+<a data-ask-aura="summary" href="/aura" style="align-self: flex-start; width: fit-content; display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px; border-radius: 6px; border: 1px solid #D7B84A; color: #E7D58B; font-size: 10.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3.5 17a8.5 8.5 0 0 1 17 0"/><path d="M7.5 17a4.5 4.5 0 0 1 9 0"/><circle cx="12" cy="17" r="1"/></svg><span>Ask AURA</span></a>
+</div>
+<div style="margin-top: 40px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #D7B84A">Planetary overview</div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.12">Nine placements</h2>
+</div>
+<div style="margin-top: 14px; background: #0A1B32; border: 1px solid rgba(231, 213, 139, 0.16); border-radius: 10px; padding: 2px 18px; display: flex; flex-direction: column">
+<div data-cosmic-placements></div>
+</div>
+<a data-ask-aura="placements" href="/aura" style="margin-top: 14px; align-self: flex-start; width: fit-content; display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px; border-radius: 6px; border: 1px solid #D7B84A; color: #E7D58B; font-size: 10.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3.5 17a8.5 8.5 0 0 1 17 0"/><path d="M7.5 17a4.5 4.5 0 0 1 9 0"/><circle cx="12" cy="17" r="1"/></svg><span>Ask AURA</span></a>
+<div style="margin-top: 40px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #D7B84A">Personality</div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 30px; line-height: 1.12">Who you are, written in the sky</h2>
+</div>
+<div style="margin-top: 14px; background: #0A1B32; border: 1px solid rgba(231, 213, 139, 0.16); border-radius: 10px; padding: 16px 18px; display: flex; flex-direction: column">
+<div data-cosmic-report></div>
+</div>
+<a data-ask-aura="personality" href="/aura" style="margin-top: 14px; align-self: flex-start; width: fit-content; display: flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px; border-radius: 6px; border: 1px solid #D7B84A; color: #E7D58B; font-size: 10.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3.5 17a8.5 8.5 0 0 1 17 0"/><path d="M7.5 17a4.5 4.5 0 0 1 9 0"/><circle cx="12" cy="17" r="1"/></svg><span>Ask AURA</span></a>
+<div style="margin-top: 18px; display: flex; align-items: center; justify-content: flex-end; gap: 8px">
+<button type="button" class="cosmic-retry" data-cosmic-download>Download PDF</button>
+<button type="button" data-cosmic-share aria-label="Share PDF on WhatsApp" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 8px; border: 1px solid rgba(215, 184, 74, 0.6); background: transparent; color: #D7B84A; text-decoration: none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.6 6.8-4.2M8.6 13.4l6.8 4.2"/></svg></button>
+</div>
+<p data-cosmic-share-status role="status"></p>
+</div>
+</div>
+</div>
+<nav aria-label="Primary" style="position: sticky; bottom: 0; z-index: 5; margin-top: auto; height: 78px; box-sizing: border-box; border-top: 1px solid rgba(174, 183, 197, 0.16); background: #071426; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr))">
+<a href="/today" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; text-decoration: none; font-size: 9.5px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: #AEB7C5">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="13" r="4"/><path d="M3 20h18M12 4v2.5M5.3 7.3l1.7 1.7M18.7 7.3 17 9"/></svg>
+<span>Today</span>
+</a>
+<a href="/cosmic" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; text-decoration: none; font-size: 9.5px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: #D7B84A">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3"/><path d="M12 3.5V9M12 15v5.5M3.5 12H9M15 12h5.5"/></svg>
+<span>Cosmic</span>
+</a>
+<a href="/aura" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; text-decoration: none; font-size: 9.5px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: #AEB7C5">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M3.5 17a8.5 8.5 0 0 1 17 0"/><path d="M7.5 17a4.5 4.5 0 0 1 9 0"/><circle cx="12" cy="17" r="1"/></svg>
+<span>AURA</span>
+</a>
+<a href="/profile" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; text-decoration: none; font-size: 9.5px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: #AEB7C5">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c1-4 4-5.5 7-5.5s6 1.5 7 5.5"/></svg>
+<span>Profile</span>
+</a>
+</nav>
+</div>
